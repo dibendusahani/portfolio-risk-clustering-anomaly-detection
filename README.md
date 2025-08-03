@@ -35,47 +35,7 @@ The goal: provide insights for portfolio construction, risk management, and anom
 - **Visualization**: cluster scatter plots, heatmaps, anomaly z-scores, interactive breakdowns
 ---
 
-## Project Structure
-
-```
-portfolio-risk-clustering/
-│
-├── data/
-│   ├── raw/                     # Raw OHLCV data (from yfinance)
-│   ├── processed/               # Feature summaries and cluster outputs
-│
-├── notebooks/                  # Exploratory analysis notebooks
-│   ├── 1.Data_Retrieval.ipynb
-│   ├── 2.Feature_Engineering.ipynb
-│   ├── 3.Dimensionality_Reduction_&_Clustering.ipynb
-│   └── 4.Insights.ipynb
-│
-├── scripts/                    # Streamlit dashboard code
-│   ├── app.py
-│   ├── data_loader.py
-│   └── visuals.py
-│
-├── requirements.txt
-├── README.md
-└── LICENSE
-```
-
-
 ---
-
-## Streamlit Dashboard
-
-A responsive web app for visualizing clustering results, surfacing anomalies, and exploring asset risk metrics interactively.
-
-Main Features:
-
-- **Index Selection**: Switch between S&P 500 and FTSE 100
-- **Cluster Summary**: Pie charts, feature distribution per cluster
-- **UMAP Visualizer**: 2D projection of risk clusters
-- **Anomaly Explorer**: Filter outliers using z-score, inspect feature profile and Sharpe z-distribution
-- **Correlation Matrix**: Feature-wise relationships per index
-- **Full Feature Table**: Sort and inspect all computed metrics
-
 
 **Sidebar Filters**
 
@@ -128,14 +88,6 @@ Example:
 
 ---
 
-To launch the app:
-
-```
-streamlit run scripts/app.py
-```
-
----
-
 ## Pipeline Summary
 
 ### Phase 1 – Data Collection & Cleaning
@@ -176,32 +128,5 @@ streamlit run scripts/app.py
 - Showed more conservative clustering with tighter Sharpe ratios
 - Outliers were mostly isolated financial or commodity-linked companies
 - Stronger presence of high-kurtosis assets
-
----
-
-## How to Use
-
-1. Clone the repository  
-2. Create environment and install dependencies:
-   ```bash
-   pip install -r requirements.txt
-   ```
-Run notebooks in order:
-```
-1.Data_Retrieval.ipynb
-
-2.Feature_Engineering.ipynb
-
-3.Dimensionality_Reduction_&_Clustering_of_Portfolio_Risk_Features.ipynb
-
-4.Insights_&_Anomaly_Detection.ipynb
-```
-
-## Author
-
-**Georgios Drosogiannis**  
- MSc in Applied Mathematics (NTUA)    
-[LinkedIn](https://www.linkedin.com/in/georgios-drosogiannis/)  
-[GitHub](https://github.com/George-Dros)
 
 ---
